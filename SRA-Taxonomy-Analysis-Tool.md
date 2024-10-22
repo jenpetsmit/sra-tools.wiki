@@ -92,19 +92,19 @@ To see the output in Taxonomy rank, run `hits_to_report.sh` from the appropriate
 ### 3.5 Reference Sequence Genome References
 The NCBI RefSeq genomic database is supplemented with the viral genome set from nt and is used as the source for k-mer creation in both "coarse" and "fine" sets.
 
-### 3.6 How Can I Cite You?
+### How Can I Cite You?
 The publication associated with this tool is available [here](https://pubmed.ncbi.nlm.nih.gov/34544477/).
 
-### 3.7 Contact SRA
+### Contact SRA
 For assistance, contact SRA staff at [sra@ncbi.nlm.nih.gov](mailto:sra@ncbi.nlm.nih.gov).
 
-# 4. Results
+# Results
 Results from the STAT tool are available via the NCBI website and cloud platforms like AWS and GCP.
 
-# 5. Sample Search
+# Sample Search
 For more information on searching STAT results, refer to the BigQuery or Athena tables.
 
-# 6. Set Up STAT Tool on Your Local Computer
+# Set Up STAT Tool on Your Local Computer
 
 ## 6.1 How to Use Two Pass Process with COVID Example
 STAT refers to a collection of tools for:
