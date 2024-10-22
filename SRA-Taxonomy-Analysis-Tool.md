@@ -25,7 +25,7 @@
 
 # Intro
 
-## 1.1 What is STAT?
+## What is STAT?
 The NCBI SRA Taxonomy Analysis Tool (STAT) identifies the taxonomic distribution of reads from next-generation sequencing runs. The tool maps individual sequencing reads to the taxonomic hierarchy and reports the taxonomic composition of reads within a sequencing run. When users submit sequence data to NCBI Submission Portal, they include BioSample type metadata that includes taxonomy metadata. The SRA submissions are run against the STAT tool to verify the submitted metadata and add the submission’s taxonomy to the NCBI Taxonomy Database.
 
 ## What is the NCBI Taxonomy Database?
@@ -34,7 +34,7 @@ The STAT tool uses the publicly available NCBI Taxonomy database containing over
 ## What is a k-mer?
 A k-mer is a unique sequence of DNA that is 32 base pairs long and has its own taxonomic identification (Tax ID). When users submit sequences to the SRA Archive, each run is compared against the Taxonomy Database. When the submission matches k-mers in the database, the results are added to the submission’s metadata to verify the submission.
 
-## 1.4 How Does the STAT Tool Work?
+## How Does the STAT Tool Work?
 The STAT tool maps sequencing reads to a taxonomic hierarchy using a two-step strategy based on exact query read matches to precomputed k-mer dictionary databases. The two-step process reduces computational load.
 
 After a submission is uploaded via the SRA Submission Portal, STAT renders the input sequence into 32 bp k-mers and then matches values against a smaller database identifying taxa for deeper analysis. The Tax IDs identified in step 1 are used to select the densely sampled k-mers derived from those taxa. Then STAT completes a second pass to focus its resources on a densely populated database of potential k-mers, enabling a refined output.
@@ -51,12 +51,12 @@ See our paper [STAT: A fast, scalable, MinHash-based k-mer tool to assess Sequen
 | `total_count`| The total count of k-mer hits for the record and all its children   |
 | `self_count` | The count of k-mer hits for the record itself                      |
 
-# 2. STAT Tool Results
+# STAT Tool Results
 
 ## Results Via NCBI
-1. From Entrez, click on a Run.
-   a. Optionally, from the Run Browser, enter SRR Accession.
-2. Click the Analysis tab. The Taxonomy Analysis result displays.
+1. From _NCBI Entrez Search_, click on a **Run**
+    a. Optionally, from the _Run Browser_, enter **SRR Accession**.
+2. Click the **Analysis** tab. The Taxonomy Analysis result displays.
 
 ## Results Via AWS
 For information on searching AWS Taxonomy metadata, see Athena.
@@ -66,7 +66,7 @@ For information on searching GCP Taxonomy metadata, see BigQuery.
 
 # 3. Install the STAT Tool with NCBI Database on Your Local Computer
 
-## 3.1 How to Set Up the STAT Tool
+## How to Set Up the STAT Tool
 ### Two Database Options
 - **Smaller Database Option** (~101 GB): Requires less storage space and memory.
 - **Larger Database Option** (~188 GB): Requires ample memory resources and multiple CPUs.
