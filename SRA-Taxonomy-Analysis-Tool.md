@@ -23,15 +23,15 @@
    - [How to Use Two Pass Process with COVID Example](#how-to-use-two-pass-process-with-covid-example)
    - [Logging Out](#logging-out)
 
-# 1. Intro
+# Intro
 
 ## 1.1 What is STAT?
 The NCBI SRA Taxonomy Analysis Tool (STAT) identifies the taxonomic distribution of reads from next-generation sequencing runs. The tool maps individual sequencing reads to the taxonomic hierarchy and reports the taxonomic composition of reads within a sequencing run. When users submit sequence data to NCBI Submission Portal, they include BioSample type metadata that includes taxonomy metadata. The SRA submissions are run against the STAT tool to verify the submitted metadata and add the submission’s taxonomy to the NCBI Taxonomy Database.
 
-## 1.2 What is the NCBI Taxonomy Database?
+## What is the NCBI Taxonomy Database?
 The STAT tool uses the publicly available NCBI Taxonomy database containing over 100,000 taxa. The database is built from our entire sequence collection, which is terabytes of input sequences representing millions of unique k-mers.
 
-## 1.3 What is a k-mer?
+## What is a k-mer?
 A k-mer is a unique sequence of DNA that is 32 base pairs long and has its own taxonomic identification (Tax ID). When users submit sequences to the SRA Archive, each run is compared against the Taxonomy Database. When the submission matches k-mers in the database, the results are added to the submission’s metadata to verify the submission.
 
 ## 1.4 How Does the STAT Tool Work?
@@ -53,15 +53,15 @@ See our paper [STAT: A fast, scalable, MinHash-based k-mer tool to assess Sequen
 
 # 2. STAT Tool Results
 
-## 2.1 Results Via NCBI
+## Results Via NCBI
 1. From Entrez, click on a Run.
    a. Optionally, from the Run Browser, enter SRR Accession.
 2. Click the Analysis tab. The Taxonomy Analysis result displays.
 
-## 2.2 Results Via AWS
+## Results Via AWS
 For information on searching AWS Taxonomy metadata, see Athena.
 
-## 2.3 Results Via GCP
+## Results Via GCP
 For information on searching GCP Taxonomy metadata, see BigQuery.
 
 # 3. Install the STAT Tool with NCBI Database on Your Local Computer
@@ -73,7 +73,7 @@ For information on searching GCP Taxonomy metadata, see BigQuery.
 
 Follow the steps below for setting up the STAT tool.
 
-### 3.2 .DBSS (Smaller DB File)
+### .DBSS (Smaller DB File)
 Request a Taxonomy list by emailing [sra@ncbi.gov](mailto:sra@ncbi.gov). Save the Taxonomy list to your SRC directory.
 
 To query the `.dbss` database, collect the following information:
@@ -83,13 +83,13 @@ To query the `.dbss` database, collect the following information:
 
 Run the `aligns_to` command to perform the query.
 
-### 3.3 Querying the .dbs Larger DB File
+### Querying the .dbs Larger DB File
 The `.dbs` file can be queried similarly to the `.dbss` database. Follow the same procedure as above for querying.
 
-### 3.4 Taxonomy Rank
+### Taxonomy Rank
 To see the output in Taxonomy rank, run `hits_to_report.sh` from the appropriate directory.
 
-### 3.5 Reference Sequence Genome References
+### Reference Sequence Genome References
 The NCBI RefSeq genomic database is supplemented with the viral genome set from nt and is used as the source for k-mer creation in both "coarse" and "fine" sets.
 
 ### How Can I Cite You?
@@ -106,7 +106,7 @@ For more information on searching STAT results, refer to the BigQuery or Athena 
 
 # Set Up STAT Tool on Your Local Computer
 
-## 6.1 How to Use Two Pass Process with COVID Example
+## How to Use Two Pass Process with COVID Example
 STAT refers to a collection of tools for:
 1. Building k-mer databases
 2. Querying those databases
