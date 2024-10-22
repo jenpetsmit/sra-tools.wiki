@@ -22,7 +22,7 @@
 6. [Set Up STAT Tool on Your Local Computer](#set-up-stat-tool-on-your-local-computer)
    - [How to Use Two Pass Process with COVID Example](#how-to-use-two-pass-process-with-covid-example)
    - [Logging Out](#logging-out)
-
+7. [Construction of k-mer Databases](#construction-of-the-k-mer-databases)
 # Intro
 
 ## What is STAT?
@@ -124,6 +124,7 @@ STAT refers to a collection of tools for
 When you're ready to quit, type the command
 ```exit```
 
+#### Construction of k-mer databases
 Construction of k-mer databases is guided by the NCBI Taxonomy Database [[5](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02490-0#ref-CR5)], specifically the four root Super Kingdoms: 
 
 - Archaea (722 species, 1330 total nodes), 
