@@ -120,7 +120,7 @@ STAT refers to a collection of tools for
 2.	querying those databases, and 
 3.	reporting results of our SRA submission pipeline using the former. 
 
-6.1.1	Logging Out
+## Logging Out
 When you're ready to quit, type the command
 ```exit```
 
