@@ -55,7 +55,9 @@ See our paper [STAT: A fast, scalable, MinHash-based k-mer tool to assess Sequen
 
 ## Results Via NCBI
 1. From _NCBI Entrez Search_, click on a **Run**
+
     a. Optionally, from the _Run Browser_, enter **SRR Accession**.
+
 2. Click the **Analysis** tab. The Taxonomy Analysis result displays.
 
 ## Results Via AWS
@@ -64,7 +66,7 @@ For information on searching AWS Taxonomy metadata, see Athena.
 ## Results Via GCP
 For information on searching GCP Taxonomy metadata, see BigQuery.
 
-# 3. Install the STAT Tool with NCBI Database on Your Local Computer
+# Install the STAT Tool with NCBI Database on Your Local Computer
 
 ## How to Set Up the STAT Tool
 ### Two Database Options
