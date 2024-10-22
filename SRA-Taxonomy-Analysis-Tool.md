@@ -124,7 +124,7 @@ STAT refers to a collection of tools for
 When you're ready to quit, type the command
 ```exit```
 
-#### Construction of k-mer databases
+# Construction of k-mer databases
 Construction of k-mer databases is guided by the NCBI Taxonomy Database [[5](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02490-0#ref-CR5)], specifically the four root Super Kingdoms: 
 
 - Archaea (722 species, 1330 total nodes), 
